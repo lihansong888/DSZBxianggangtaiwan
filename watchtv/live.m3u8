@@ -1,164 +1,162 @@
 #EXTM3U
-#EXTINF:-1 group-title="SH央视频道",世界地理
-http://38.75.136.137:98/gslb/dsdqpub/sjdl.m3u8?auth=testpub
-#EXTINF:-1 group-title="SH央视频道",卫生健康
-http://204.12.221.218:8181/3m1080p/wsjk.m3u8
-#EXTINF:-1 group-title="SH央视频道",CCTV1
-http://192.151.150.154/live/cctv1hd.m3u8
-#EXTINF:-1 group-title="SH央视频道",CCTV2
-http://112.123.243.37:50085/tsfile/live/0002_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 group-title="SH央视频道",CCTV3
-http://112.123.243.37:50085/tsfile/live/0003_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 group-title="SH央视频道",CCTV4
-http://112.123.243.37:50085/tsfile/live/0004_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 group-title="SH央视频道",CCTV5
-http://221.226.51.220:50081/newlive/live/hls/6/live.m3u8
-#EXTINF:-1 group-title="SH央视频道",CCTV5+
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5PLUS/G_CCTV-5PLUS.m3u8
-#EXTINF:-1 group-title="SH央视频道",CCTV6
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-6-HQ/G_CCTV-6-HQ.m3u8
-#EXTINF:-1 group-title="SH央视频道",CCTV7
-http://113.26.251.182:8009/hls/7/index.m3u8
-#EXTINF:-1 group-title="SH央视频道",CCTV8
-http://38.75.136.137:98/gslb/dsdqca/cctv8hd.m3u8?auth=test20251009
-#EXTINF:-1 group-title="SH央视频道",CCTV9
-http://38.75.136.137:98/gslb/dsdqca/cctv9hd.m3u8?auth=test20251009
-#EXTINF:-1 group-title="SH央视频道",CCTV10
-http://124.90.45.52:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="SH央视频道",CCTV11
-http://112.123.243.37:50085/tsfile/live/0012_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 group-title="SH央视频道",CCTV12
-http://112.123.243.37:50085/tsfile/live/0013_1.m3u8?key=txiptv&playlive=0&authid=0
+http://101.66.199.59:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 group-title="SH央视频道",CCTV13
-http://107.150.60.122/live/cctv13hd.m3u8
+http://219.147.245.238:25480/newlive/live/hls/14/live.m3u8
+#EXTINF:-1 group-title="SH央视频道",CCTV8K
+http://38.75.136.137:98/gslb/dsdqpub/cctv8k.m3u8?auth=testpub
+#EXTINF:-1 group-title="SH央视频道",CCTV1
+http://101.66.194.149:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="SH央视频道",CCTV2
+http://121.57.88.206:898/hls/2/index.m3u8
+#EXTINF:-1 group-title="SH央视频道",CCTV4
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv4k
+#EXTINF:-1 group-title="SH央视频道",CCTV5+
+http://121.57.88.206:898/hls/18/index.m3u8
+#EXTINF:-1 group-title="SH央视频道",CCTV6
+http://101.66.199.59:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="SH央视频道",CCTV7
+http://101.66.198.56:9901/tsfile/live/0007_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="SH央视频道",CCTV8
+http://122.136.195.178:8085/hls/8/index.m3u8
+#EXTINF:-1 group-title="SH央视频道",CCTV9
+http://101.66.198.104:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="SH央视频道",CCTV10
+http://101.66.194.149:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="SH央视频道",CCTV11
+http://101.66.194.149:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="SH央视频道",CCTV12
+http://101.66.194.149:9901/tsfile/live/0012_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 group-title="SH央视频道",CCTV15
-http://112.123.243.37:50085/tsfile/live/0016_1.m3u8?key=txiptv&playlive=0&authid=0
+http://101.66.198.154:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 group-title="SH央视频道",CCTV16
-http://27.129.145.110:4433/hls/16/index.m3u8
+http://122.136.195.178:8085/hls/16/index.m3u8
 #EXTINF:-1 group-title="SH央视频道",CCTV17
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/G_CCTV-17-HQ.m3u8
+http://122.136.195.178:8085/hls/17/index.m3u8
 #EXTINF:-1 group-title="SH央视频道",CCTV4K
-http://107.150.60.122/live/cctv4k.m3u8
+http://38.75.136.137:98/gslb/dsdqbv/cctv4k.m3u8?auth=test20251009
 #EXTINF:-1 group-title="SH央视频道",风云剧场
-http://38.75.136.137:98/gslb/dsdqpub/fyjc.m3u8?auth=testpub
+http://192.151.150.154/live/fyjc.m3u8
 #EXTINF:-1 group-title="SH央视频道",兵器科技
 http://38.75.136.137:98/gslb/dsdqbv/gfjs.m3u8?auth=test20251009
 #EXTINF:-1 group-title="SH央视频道",第一剧场
-https://live.264788.xyz/channel/diyijuchang?streamid=d81e188b59ece96b7e8f1ce34aea3ef8&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+http://38.75.136.137:98/gslb/dsdqbv/dyjc.m3u8?auth=test20251009
 #EXTINF:-1 group-title="SH央视频道",央视台球
-https://epg.pw/stream/ca9c1cd4b97fb824cedd7fedfd0c7a950afdd7f00751cfbb7c2d89831d7746a5.m3u8
+http://107.150.60.122/live/ystq.m3u8
 #EXTINF:-1 group-title="SH央视频道",风云足球
-http://38.75.136.137:98/gslb/dsdqbv/fyzq.m3u8?auth=test20251009
+http://38.75.136.137:98/gslb/dsdqpub/fyzq.m3u8?auth=testpub
 #EXTINF:-1 group-title="SH央视频道",高尔夫网球
 http://38.75.136.137:98/gslb/dsdqbv/gefwq.m3u8?auth=test20251009
+#EXTINF:-1 group-title="SH央视频道",世界地理
+http://192.151.150.154/live/sjdl.m3u8
 #EXTINF:-1 group-title="SH央视频道",风云音乐
-https://live.264788.xyz/channel/fengyunyinyue?streamid=be37d16b874e7ba11dd383d7ecd75752&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+http://38.75.136.137:98/gslb/dsdqbv/fyyy.m3u8?auth=test20251009
 #EXTINF:-1 group-title="SH央视频道",女性时尚
-http://192.151.150.154/live/nxss.m3u8
+http://107.150.60.122/live/nxss.m3u8
 #EXTINF:-1 group-title="SH央视频道",怀旧剧场
-https://live.264788.xyz/channel/huaijiujuchang?streamid=7e5d1abdddde08f588234f3f640f75ff&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+http://192.151.150.154/live/hjjc.m3u8
 #EXTINF:-1 group-title="SH央视频道",央视文化精品
 http://183.11.239.36:808/hls/97/index.m3u8
+#EXTINF:-1 group-title="SH央视频道",卫生健康
+http://192.151.150.154/live/wsjk.m3u8
 #EXTINF:-1 group-title="SH央视频道",电视指南
-http://204.12.221.218:8181/3m1080p/dszn.m3u8
+http://38.75.136.137:98/gslb/dsdqpub/dszn.m3u8?auth=testpub
 #EXTINF:-1 group-title="SH央视频道",老故事
-http://38.75.136.137:98/gslb/dsdqpub/cwjd.m3u8?auth=testpub
+http://192.151.150.154/live/lgs.m3u8
 #EXTINF:-1 group-title="SH央视频道",发现之旅
-http://192.151.150.154/live/fxzl.m3u8
-#EXTINF:-1 group-title="SH央视频道",CCTV8K
-http://38.75.136.137:98/gslb/dsdqpub/cctv8k.m3u8?auth=testpub
+http://38.75.136.137:98/gslb/dsdqpub/fxzl.m3u8?auth=testpub
 #EXTINF:-1 group-title="SH央视频道",CETV1
-https://h5cul1yar48um3t.wcetv.com/hls/wcetv318.m3u8
+http://38.75.136.137:98/gslb/dsdqbv/cetv1hd.m3u8?auth=test20251009
 #EXTINF:-1 group-title="SH央视频道",CETV2
 http://175.24.134.198:1234/923287211
 #EXTINF:-1 group-title="SH央视频道",CETV4
-http://139.155.176.95:1905/923287339
+http://175.24.134.198:1234/923287339
 #EXTINF:-1 group-title="SH卫视频道",天津卫视
-http://45.192.97.170:8880/play/265900.m3u8
+https://iptv.catvod.com/catvod.php?id=tjws
 #EXTINF:-1 group-title="SH卫视频道",江西卫视
-http://173.208.212.130:8181/1080p/jxwshd.m3u8
-#EXTINF:-1 group-title="SH卫视频道",内蒙古卫视
-http://38.75.136.137:98/gslb/dsdqpub/nmgws.m3u8?auth=testpub
-#EXTINF:-1 group-title="SH卫视频道",延边卫视
-https://srs.iyb983.cn/video/CYS/index.m3u8
-#EXTINF:-1 group-title="SH卫视频道",香港卫视
-https://epg.pw/stream/ad0b854c8dbe94e0e45c618aa5a6da822e8437f77ae84fdf6718423015495aaa.m3u8
-#EXTINF:-1 group-title="SH卫视频道",安多卫视
-http://121.199.48.54/live1/xuexi.m3u8?id=qhzy&usign=4BWxuh9_gg-smcul3IYEag
-#EXTINF:-1 group-title="SH卫视频道",北京卫视
-http://36.110.54.118:866/hls/14/index.m3u8
-#EXTINF:-1 group-title="SH卫视频道",湖南卫视
-http://58.54.146.106:85/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="SH卫视频道",东方卫视
-http://112.123.243.37:50085/tsfile/live/0124_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 group-title="SH卫视频道",四川卫视
-http://180.113.167.105:60001/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="SH卫视频道",安徽卫视
-http://112.99.193.34:9901/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="SH卫视频道",山东卫视
-http://222.90.21.30:9901/hls/26/index.m3u8
-#EXTINF:-1 group-title="SH卫视频道",广东卫视
-http://124.228.160.201:9901/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="SH卫视频道",广西卫视
-https://live.264788.xyz/channel/guangxiweishi?streamid=b3bc55706bd074b608a3b955fbffea4b&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
-#EXTINF:-1 group-title="SH卫视频道",江苏卫视
-http://112.123.243.37:50085/tsfile/live/0017_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 group-title="SH卫视频道",河北卫视
-http://219.147.245.238:25480/newlive/live/hls/93/live.m3u8
-#EXTINF:-1 group-title="SH卫视频道",河南卫视
-http://27.129.145.110:4433/hls/33/index.m3u8
-#EXTINF:-1 group-title="SH卫视频道",浙江卫视
-http://112.123.243.37:50085/tsfile/live/0019_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 group-title="SH卫视频道",海南卫视
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HAINAN-HQ/G_HAINAN-HQ.m3u8
-#EXTINF:-1 group-title="SH卫视频道",深圳卫视
-http://45.192.97.170:8880/play/265907.m3u8
-#EXTINF:-1 group-title="SH卫视频道",湖北卫视
-http://112.123.243.37:50085/tsfile/live/1001_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 group-title="SH卫视频道",山西卫视
-https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHANXI-HQ/G_SHANXI-HQ.m3u8
-#EXTINF:-1 group-title="SH卫视频道",东南卫视
-http://live.zohi.tv/video/s10001-fztv-3/index.m3u8
+http://38.75.136.137:98/gslb/dsdqpub/jxwshd.m3u8?auth=testpub
 #EXTINF:-1 group-title="SH卫视频道",贵州卫视
-https://live.264788.xyz/channel/guizhouweishi?streamid=091bd59ea031989839c23459bb8cc9d4&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
-#EXTINF:-1 group-title="SH卫视频道",辽宁卫视
-http://198.204.228.26/live/lnwshd.m3u8
+http://45.192.97.170:8880/play/265888.m3u8
 #EXTINF:-1 group-title="SH卫视频道",重庆卫视
-http://124.90.45.52:9901/tsfile/live/0142_1.m3u8?key=txiptv&playlive=1&authid=0
+http://107.150.60.122/live/cqwshd.m3u8
+#EXTINF:-1 group-title="SH卫视频道",三沙卫视
+http://38.75.136.137:98/gslb/dsdqpub/ssws.m3u8?auth=testpub
+#EXTINF:-1 group-title="SH卫视频道",延边卫视
+http://stream2.jlntv.cn/jlyb/sd/live.m3u8
+#EXTINF:-1 group-title="SH卫视频道",南方卫视
+http://116.77.33.98:44330/tsfile/live/1007_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="SH卫视频道",北京卫视
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=bjwshd
+#EXTINF:-1 group-title="SH卫视频道",湖南卫视
+http://192.151.150.154/live/hnws4k.m3u8
+#EXTINF:-1 group-title="SH卫视频道",东方卫视
+http://101.66.198.104:9901/tsfile/live/0018_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="SH卫视频道",四川卫视
+http://101.66.198.56:9901/tsfile/live/0123_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="SH卫视频道",安徽卫视
+http://27.129.145.110:4433/hls/26/index.m3u8
+#EXTINF:-1 group-title="SH卫视频道",山东卫视
+http://101.66.198.56:9901/tsfile/live/0131_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="SH卫视频道",广东卫视
+http://222.90.21.30:9901/hls/22/index.m3u8
+#EXTINF:-1 group-title="SH卫视频道",广西卫视
+http://101.66.198.104:9901/tsfile/live/0113_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="SH卫视频道",江苏卫视
+http://101.66.198.104:9901/tsfile/live/0017_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="SH卫视频道",河北卫视
+http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEBEI-HQ/G_HEBEI-HQ.m3u8
+#EXTINF:-1 group-title="SH卫视频道",河南卫视
+http://38.75.136.137:98/gslb/dsdqbv/hawshd.m3u8?auth=test20251009
+#EXTINF:-1 group-title="SH卫视频道",浙江卫视
+http://101.66.198.104:9901/tsfile/live/0124_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="SH卫视频道",海南卫视
+http://61.138.99.166:10080/hls/99/index.m3u8
+#EXTINF:-1 group-title="SH卫视频道",深圳卫视
+http://198.204.228.26/live/szwshd.m3u8
+#EXTINF:-1 group-title="SH卫视频道",湖北卫视
+http://101.66.198.154:9901/tsfile/live/0132_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="SH卫视频道",山西卫视
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=sxwshd
+#EXTINF:-1 group-title="SH卫视频道",东南卫视
+http://61.138.99.166:10080/hls/88/index.m3u8
+#EXTINF:-1 group-title="SH卫视频道",辽宁卫视
+http://101.66.195.168:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 group-title="SH卫视频道",黑龙江卫视
-http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEILONGJIANG-HQ/G_HEILONGJIANG-HQ.m3u8
+http://101.66.199.59:9901/tsfile/live/0143_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="SH卫视频道",内蒙古卫视
+http://192.151.150.154/live/nmgws.m3u8
 #EXTINF:-1 group-title="SH卫视频道",宁夏卫视
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=nxws
 #EXTINF:-1 group-title="SH卫视频道",陕西卫视
-http://45.192.97.170:8880/play/265898.m3u8
+http://107.150.60.122/live/snwshd.m3u8
 #EXTINF:-1 group-title="SH卫视频道",甘肃卫视
-https://live.gstv.com.cn/live/oxfhvoy.m3u8
+http://192.151.150.154/live/gswshd.m3u8
 #EXTINF:-1 group-title="SH卫视频道",吉林卫视
-http://45.192.97.170:8880/play/265906.m3u8
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jlwshd
 #EXTINF:-1 group-title="SH卫视频道",云南卫视
-http://36.136.38.87:9901/tsfile/live/0119_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="SH卫视频道",三沙卫视
-http://livessws.hnntv.cn/live/ssws_260111hnntv.m3u8
+http://198.204.228.26/live/ynwshd.m3u8
 #EXTINF:-1 group-title="SH卫视频道",青海卫视
-http://38.75.136.137:98/gslb/dsdqbv/qhws.m3u8?auth=test20251009
-#EXTINF:-1 group-title="SH卫视频道",新疆卫视
-http://58.56.162.102:4466/newlive/live/hls/44/live.m3u8
+http://112.27.5.218:9901/tsfile/live/faacts/0140_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="SH卫视频道",西藏卫视
-http://192.151.150.154/live/xzws.m3u8
+http://38.75.136.137:98/gslb/dsdqpub/xzwshd.m3u8?auth=testpub
 #EXTINF:-1 group-title="SH卫视频道",兵团卫视
-http://107.150.60.122/live/btws.m3u8
-#EXTINF:-1 group-title="SH卫视频道",南方卫视
-http://120.237.39.10:9901/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&down=1
+http://192.151.150.154/live/btws.m3u8
 #EXTINF:-1 group-title="SH卫视频道",厦门卫视
-http://192.151.150.154/live/xmws.m3u8
+http://198.204.228.26/live/xmws.m3u8
+#EXTINF:-1 group-title="SH卫视频道",新疆卫视
+https://live.264788.xyz/channel/xinjiangweishi?streamid=4f481f56ae39ce5d24203471de9df635&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+#EXTINF:-1 group-title="SH卫视频道",香港卫视
+http://zhibo.hkstv.tv/livestream/mutfysrq/playlist.m3u8#http://zhibo.hkstv.tv/livestream/mutfysrq.flv
 #EXTINF:-1 group-title="SH卫视频道",康巴卫视
-http://121.199.48.54/live1/xuexi.m3u8?id=kbws&usign=4BWxuh9_gg-smcul3IYEag
+http://110.185.237.164:8888/hls/30/index.m3u8
+#EXTINF:-1 group-title="SH卫视频道",安多卫视
+http://121.199.48.54/live1/xuexi.m3u8?id=qhzy&usign=4BWxuh9_gg-smcul3IYEag
 #EXTINF:-1 group-title="SH卫视频道",大湾区卫视
-http://38.75.136.137:98/gslb/dsdqbv/nfws.m3u8?auth=test20251009
+http://167.88.62.43:64011/0.ts
 #EXTINF:-1 group-title="SH卫视频道",农林卫视
-http://222.90.21.30:9901/hls/66/index.m3u8
+http://107.150.60.122/live/snnl.m3u8
 #EXTINF:-1 group-title="SH卫视频道",海峡卫视
-https://10.fast.hidns.vip/163189/hxws/
+https://168.sryze.cc/163189/hxws
 #EXTINF:-1 group-title="4gtv直播",ARIRANG阿里郎頻道
 https://www.caonizuzong.cc.cd/4gtv?id=4gtv-4gtv079
 #EXTINF:-1 group-title="4gtv直播",fun探索娛樂台
